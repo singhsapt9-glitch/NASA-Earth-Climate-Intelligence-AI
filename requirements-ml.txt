@@ -1,0 +1,4 @@
+-r requirements.txt
+# TensorFlow is optional for the dashboard's baseline models, but required for LSTM.
+# Python 3.11 or 3.12 is recommended for broad TensorFlow wheel availability.
+tensorflow>=2.16,<3
